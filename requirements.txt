@@ -1,0 +1,4 @@
+litellm>=1.55.0
+redis>=5
+psycopg2-binary>=2.9
+python-dotenv>=1.0
