@@ -6,5 +6,5 @@ COPY requirements.txt .
 RUN uv pip install --system -r requirements.txt
 COPY src ./src
 ENV PYTHONPATH=/app/src
-ENV STRATEGIST_INTERVAL_SEC=120
+ENV STRATEGIST_INTERVAL_SEC=45
 CMD ["python", "-m", "strategist.main"]
